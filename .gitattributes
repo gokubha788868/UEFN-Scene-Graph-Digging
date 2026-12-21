@@ -1,0 +1,4 @@
+*.uasset binary
+*.png binary
+*.verse text eol=lf
+*.py text eol=lf

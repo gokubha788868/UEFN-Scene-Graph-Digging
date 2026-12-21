@@ -1,0 +1,116 @@
+{
+  "DigTest_Foundation": {
+    "asset": "SM_DigFoundation",
+    "location_cm": [
+      20000.0,
+      0.0,
+      1000.0
+    ],
+    "rotation_degrees": {
+      "roll": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0
+    },
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "folder": "DigTest"
+  },
+  "DigTest_Controller": {
+    "asset": "dig_site_device",
+    "location_cm": [
+      20000.0,
+      0.0,
+      400.0
+    ],
+    "rotation_degrees": {
+      "roll": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0
+    },
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "folder": "DigTest"
+  },
+  "DigTest_Entry_P1": {
+    "asset": "SM_DigEntry",
+    "location_cm": [
+      -6020.0,
+      -3230.0,
+      93.0
+    ],
+    "rotation_degrees": {
+      "roll": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0
+    },
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "folder": "DigTest"
+  },
+  "DigTest_Landing": {
+    "asset": "SM_DigDeck",
+    "location_cm": [
+      20720.0,
+      0.0,
+      1840.0
+    ],
+    "rotation_degrees": {
+      "roll": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0
+    },
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "folder": "DigTest"
+  },
+  "DigTest_Exit_Top": {
+    "asset": "SM_DigReturn",
+    "location_cm": [
+      21250.0,
+      0.0,
+      1840.0
+    ],
+    "rotation_degrees": {
+      "roll": -0.0,
+      "pitch": 0.0,
+      "yaw": 180.0
+    },
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "folder": "DigTest"
+  },
+  "DigTest_Exit_Lower": {
+    "asset": "SM_DigReturn",
+    "location_cm": [
+      20885.0,
+      0.0,
+      1000.0
+    ],
+    "rotation_degrees": {
+      "roll": -0.0,
+      "pitch": 0.0,
+      "yaw": 90.0
+    },
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "folder": "DigTest"
+  }
+}

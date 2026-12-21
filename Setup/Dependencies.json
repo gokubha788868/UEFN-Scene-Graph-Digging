@@ -1,0 +1,828 @@
+{
+  "FourWardens/DigCells/M_DigStrata": [
+    "FourWardens/DigCells/T_DigLoam",
+    "FourWardens/DigCells/T_DigTurf"
+  ],
+  "FourWardens/DigCells/SM_Cut001": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut002": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut003": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut004": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut005": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut006": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut007": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut008": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut009": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut010": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut011": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut012": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut013": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut014": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut015": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut016": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut017": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut018": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut019": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut020": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut021": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut022": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut023": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut024": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut025": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut026": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut027": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut028": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut029": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut030": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut031": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut032": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut033": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut034": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut035": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut036": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut037": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut038": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut039": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut040": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut041": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut042": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut043": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut044": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut045": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut046": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut047": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut048": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut049": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut050": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut051": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut052": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut053": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut054": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut055": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut056": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut057": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut058": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut059": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut060": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut061": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut062": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut063": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut064": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut065": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut066": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut067": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut068": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut069": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut070": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut071": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut072": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut073": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut074": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut075": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut076": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut077": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut078": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut079": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut080": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut081": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut082": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut083": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut084": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut085": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut086": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut087": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut088": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut089": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut090": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut091": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut092": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut093": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut094": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut095": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut096": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut097": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut098": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut099": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut100": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut101": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut102": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut103": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut104": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut105": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut106": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut107": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut108": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut109": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut110": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut111": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut112": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut113": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut114": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut115": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut116": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut117": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut118": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut119": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut120": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut121": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut122": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut123": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut124": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut125": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut126": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut127": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut128": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut129": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut130": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut131": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut132": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut133": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut134": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut135": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut136": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut137": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut138": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut139": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut140": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut141": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut142": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut143": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut144": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut145": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut146": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut147": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut148": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut149": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut150": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut151": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut152": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut153": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut154": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut155": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut156": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut157": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut158": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut159": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut160": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut161": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut162": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut163": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut164": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut165": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut166": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut167": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut168": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut169": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut170": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut171": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut172": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut173": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut174": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut175": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut176": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut177": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut178": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut179": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut180": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut181": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut182": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut183": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut184": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut185": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut186": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut187": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut188": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut189": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut190": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut191": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut192": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut193": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut194": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut195": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut196": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut197": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut198": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut199": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut200": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut201": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut202": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut203": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut204": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut205": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut206": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut207": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut208": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut209": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut210": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut211": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut212": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut213": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut214": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut215": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut216": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut217": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut218": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut219": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut220": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut221": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut222": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut223": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut224": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut225": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut226": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut227": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut228": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut229": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut230": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut231": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut232": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut233": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut234": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut235": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut236": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut237": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut238": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut239": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut240": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut241": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut242": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut243": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut244": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut245": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut246": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut247": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut248": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut249": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut250": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut251": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut252": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut253": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut254": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut255": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut256": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut257": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut258": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut259": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut260": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut261": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut262": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut263": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut264": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut265": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut266": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut267": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut268": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_Cut269": [
+    "FourWardens/DigCells/M_DigStrata"
+  ],
+  "FourWardens/DigCells/SM_DigDeck": [
+    "FourWardens/M_PT_Palette"
+  ],
+  "FourWardens/DigCells/SM_DigEntry": [
+    "FourWardens/M_PT_Palette"
+  ],
+  "FourWardens/DigCells/SM_DigFoundation": [
+    "FourWardens/M_PT_Palette"
+  ],
+  "FourWardens/DigCells/SM_DigReturn": [
+    "FourWardens/M_PT_Palette"
+  ],
+  "FourWardens/DigCells/T_DigLoam": [],
+  "FourWardens/DigCells/T_DigTurf": [],
+  "FourWardens/M_PT_Palette": []
+}
